@@ -1,0 +1,32 @@
+{
+  "documents": 300,
+  "columns": [
+    "doc_id",
+    "title",
+    "url",
+    "content",
+    "crawl_date",
+    "kategori"
+  ],
+  "missing_values": {
+    "doc_id": 0,
+    "title": 0,
+    "url": 0,
+    "content": 0,
+    "crawl_date": 0,
+    "kategori": 0
+  },
+  "duplicate_url": 0,
+  "duplicate_title": 0,
+  "duplicate_content": 0,
+  "category_counts": {
+    "review": 80,
+    "umum": 75,
+    "go-green": 73,
+    "prototype": 72
+  },
+  "mean_content_words": 372.55,
+  "min_crawl_date": "2026-10-11 22:51:14",
+  "max_crawl_date": "2026-10-11 23:01:55",
+  "interpretation": "Sesuai untuk eksperimen retrieval; tidak memadai untuk klaim tren temporal karena rentang crawling sangat singkat."
+}
