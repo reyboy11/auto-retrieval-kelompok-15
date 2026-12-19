@@ -6,7 +6,7 @@ Aplikasi temu kembali informasi (*Information Retrieval*) untuk menelusuri kolek
 
 - **Dashboard Streamlit:** https://auto-retrieval-kelompok-15-yhfrymocxyxruqt2isagtn.streamlit.app/
 - **GitHub Repository:** https://github.com/reyboy11/auto-retrieval-kelompok-15
-- **Google Colab:** Tambahkan tautan notebook eksperimen yang telah dijalankan.
+- **Google Colab:** https://colab.research.google.com/drive/1nYSU9qhEL_6NMa5Q4gueuNBCHV6zWvCk?usp=sharing
 
 ## Identitas Pengembang
 
